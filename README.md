@@ -1,0 +1,2 @@
+# deepreasearch_PPTproduct_agent_4teach
+用来做课件的agent，先进性多agent调研，然后生成ppt，带一点排版美化
